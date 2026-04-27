@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link href="https://googleapis.com" rel="stylesheet">
+  <title>Frontend Mentor | NFT preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body{
+      background-color:  hsl(217, 54%, 11%);
+        font-family: 'Outfit', sans-serif;
+    }
+    .style01{
+      width: 330px;
+      justify-content: center;
+      background-color: hsl(216, 50%, 16%);
+      border-radius: 15px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 10px;
+
+   
+    }
+    .style02{
+        display: flex;
+        flex-direction: column;
+      justify-content: center;
+      align-items: center; 
+    }
+    .style03{
+      border-radius: 10px;
+      width: 300px;
+         margin-top: 10px;
+    }
+    .style04{
+      color: hsl(0, 0%, 100%);
+      width: 100%;
+      text-align: left;
+      font-size: 18px;
+      margin-left: 40px;
+      margin-top: 25px;
+     
+    }
+    .style05{
+      color: hsl(215, 32%, 27%);
+      margin-left: 20px;
+      margin-top: 10px;
+      font-size: 18px;
+      font-weight: normal;
+    }
+   .style06{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;           /* يخلي الأيقونة والنص بمستوى واحد عمودياً */
+    width: 90%;                   /* حتى ياخذ العرض الكامل للكارت */
+    margin-top: 8px;  
+   }
+   .style07{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: hsl(178, 100%, 50%);
+   }
+   .style10{
+      display: flex;
+    align-items: center;
+    gap: 7px;
+    font-weight: 600;
+    color: hsl(215, 51%, 70%) ;
+   }
+  .style13{ 
+     width: 90%;             /* ضروري جداً حتى يمتد بعرض الكارت */
+  border: none;           /* نمسح الحواف الافتراضية للـ hr */
+  border-top: 1px solid hsl(215, 32%, 27%); /* نحدد لون الخط وسمكه */
+  margin: 20px 0;  
+ }
+   .style14{
+    display: flex;
+  align-items: center;
+  gap: 15px; /* مسافة طبيعية ومرتبة بين الصورة والاسم */
+  width: 90%;
+  margin-bottom: 15px;
+   }
+   .style15{
+    width: 40px;
+    height: 40px;
+    display: flex ;
+    border:2px solid hsl(0, 0%, 100%);
+    border-radius: 50%;
+   }
+   .style16{
+    color: white;
+  display: flex;
+  gap: 5px; /* مسافة بسيطة بين Creation of والاسم */
+  font-size: 15px;
+  
+   }
+   .style17{
+    color:hsl(215, 51%, 70%) ;
+   }
+   /* هذا الكود يشتغل فقط على الشاشات الصغيرة (الموبايلات) */
+@media (max-width: 400px) {
+  .style01 {
+    width: 90%; /* يخلي الكارت يأخذ 90% من عرض شاشة الموبايل بدلاً من رقم ثابت */
+    margin: 20px auto; /* يوسط الكارت ويترك مسافة بسيطة فوق وتحت */
+  }
+
+  .style03 {
+    width: 100%; /* يخلي الصورة تأخذ العرض الكامل المتاح بداخل الكارت */
+    height: auto;
+  }
+
+  .style04 {
+    font-size: 20px; /* تصغير حجم العنوان شوية ليناسب الشاشة */
+    margin-left: 20px; /* تقليل المسافة الجانبية حتى ما ينحشر النص */
+  }
+
+  .style05 {
+    font-size: 16px;
+    margin-left: 20px;
+  }
+}
+
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+<main class="style01">
+  <div class="style02">
+    <img class="style03" src="images/image-equilibrium.jpg" alt="equilibrium">
+    <h1 class="style04">  Equilibrium #3429</h1>
+    <p class="style05">  Our Equilibrium collection promotes balance and calm.</p>
+    <div class="stats-container style06">
+  <div class="eth-price style07">
+    <img class="style08" src="./images/icon-ethereum.svg" alt="ETH icon">
+    <span class="style09">0.041 ETH</span>
+  </div>
+  <div class="time-left style10">
+    <img class="style11" src="./images/icon-clock.svg" alt="clock icon">
+    <span class="style12">3 days left</span>
+  </div>
+</div>
+<hr class="style13">
+<div class="style14">
+  <img class="style15" src="images/image-avatar.png" alt="">
+  <p class="style16"><span class="style17">  Creation of</span>Jules Wyvern</p>
+</div>
+
+  </div>
+
+</main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Esraa</a>.
+  </footer>
+</body>
+</html>
